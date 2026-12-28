@@ -55,5 +55,10 @@ header {
 /* main */
 #brand-info{
     margin-top: 180px;
-
+    /* padding: 15px; */
+}
+#founded-on{
+    font-size: 12px;
+    letter-spacing: 2px;
+    padding: 10px 0px;
 }

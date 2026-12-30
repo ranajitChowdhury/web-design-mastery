@@ -3,3 +3,154 @@
     padding: 0px;
     box-sizing: border-box;
 }
+
+#header {
+    width:100%;
+    height: 60px;
+    background-color: #ffffff;
+    display: grid;
+    grid-template-columns: 2fr 10fr;
+    column-gap: 20px;
+    overflow: hidden;
+    border-bottom: 0.2px solid lightgray;
+}
+
+/* header logo start */
+#header-logo{
+    align-self: center;
+    justify-self: center;
+}
+/* header-logo */
+#header-logo img{
+    max-width: 80%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    /* margin: 0 auto; */
+}
+/* header logo end */
+
+/* header menu start */
+#header-menus{
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    column-gap: 20px;
+}
+
+#header-menu1{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1.3fr 1fr 1.5fr 1fr;
+    align-items: center;
+    justify-items: center;
+}
+.header-menu-items{
+    text-decoration: none;
+    color: black;
+    padding: 10px 8px;
+    font-size: 14px;
+}
+#header-menu1 .header-menu-items:hover{
+    color: rgb(73, 71, 71);
+    border-bottom: 2px solid #4E2715;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+    font-size: 15px;
+}
+
+#header-menu2{
+    display: grid;
+    grid-template-columns: 1fr 1fr 3fr;
+    align-items: center;
+}
+
+#header-search, #header-cart{
+    justify-self: end;
+}
+#header-search:hover span, #header-cart:hover span{
+    color: #4E2715;
+    font-size: 30px;
+}
+
+#header-order_ahead {
+    justify-self: center;
+    display: grid;
+    grid-template-columns: 8fr 4fr;
+    align-items: center;
+    justify-items: center;
+    background-color: #4E2715;
+    border-radius: 10px;
+    color: #ffffff;
+    padding-left: 10px;
+    padding-right: 0px;
+}
+
+#header-order_ahead .material-symbols-outlined{
+    font-size: 18px;
+}
+#header-order_ahead:hover{
+    background-color: #8b4c2e;
+}
+
+/* header menu end */
+
+/* hero section start */
+#hero{
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1.5fr 2fr;
+}
+
+
+
+
+/* @media query for midium screens */
+@media (max-width: 786px) {
+    #header{
+        grid-template-columns: 6fr 6fr;
+        
+    }
+    #header-menu1{
+        display: none;
+    }
+    #header-menus {
+        grid-template-columns: 1fr;
+        column-gap: 0px;
+    }
+}
+
+/* @media query for small screens */
+@media (max-width: 480px) {
+    #header{
+        height: 50px;
+        grid-template-columns: 8fr 4fr;
+    }
+    #header-logo{
+        align-self: self-start;
+    }
+    #header-order_ahead{
+        display: none;
+    }
+    #header-menu2{
+        grid-template-columns: 1fr 1fr;
+        justify-items: center;
+    }#header-search, #header-cart{
+        justify-self: center;
+    }
+    #header-search span, #header-cart span{
+        font-size: 25px;
+    }
+    #header-search:hover span, #header-cart:hover span{
+    font-size: 30px;
+}
+
+}
+
+/* @media query for mini screens */
+@media (max-width: 328px) {
+    #header-logo{
+        align-self: center;
+    }
+    #header-logo img{
+        max-width: 100%;
+    }
+}
